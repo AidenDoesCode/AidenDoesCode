@@ -20,11 +20,11 @@
 
 <img align="right" src="assets/coffee.gif" alt="coffee break" width="230" />
 
-- 🔭 I'm currently working on building a full-stack app @ https://github.com/AidenDoesCode/WorkoutTracker
-- 🌱 I'm currently learning Java & the SpringBoot framework!
+- 🔭 I'm currently working on building a an autobattler stlye game on Unity!
+- 🌱 I'm currently learning Java & the SpringBoot framework, UI Toolkit system on Unity!
 - 👯 I'm looking to collaborate on **open source projects, games, and learning full-stack apps!**
-- 💬 Ask me about **game development & uark**
-- 📫 How to reach me: **aidenramsey06@gmail.com**
+- 💬 Ask me about **game development, uark, games**
+- 📫 How to reach me: **aidenramsey06@gmail.com, Instagram: aidennramseyy**
 - ⚡ Fun fact: **I like hiking in the Ozark Mountains and I love starting my day off with coffee**
 - 📄 Know about my experiences: **[My Resume](https://docs.google.com/document/d/1bBqsMYyfLivHehCbQmaZlLfZ3OpsUL9Z/edit?usp=sharing&ouid=106410170959146893619&rtpof=true&sd=true)**
 
