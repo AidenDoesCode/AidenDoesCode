@@ -20,8 +20,8 @@
 
 <img align="right" src="assets/coffee.gif" alt="coffee break" width="230" />
 
-- 🔭 I'm currently working on transistioning to learning Godot and the associated language GdScript!
-- 🌱 I'm currently learning Godot & the GdScript!
+- 🔭 I'm currently working on a pong roguelike!
+- 🌱 I'm currently learning the Godot Game Engine and 2D Art!
 - 👯 I'm looking to collaborate on **open source projects, games, and learning full-stack apps!**
 - 💬 Ask me about **game development, uark, games**
 - 📫 How to reach me: **aidenramsey06@gmail.com, Instagram: aidennramseyy, Discord: .aidenram **
